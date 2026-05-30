@@ -1,0 +1,7 @@
+# Dataset files (26MB — download via kagglehub)
+data/
+# Model files (pickles)
+models/
+# Python cache
+__pycache__/
+*.pyc
