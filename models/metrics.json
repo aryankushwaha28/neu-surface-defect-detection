@@ -1,0 +1,107 @@
+{
+  "accuracy": 0.9611,
+  "precision_weighted": 0.9668,
+  "recall_weighted": 0.9611,
+  "f1_weighted": 0.9604,
+  "n_train": 1440,
+  "n_val": 360,
+  "n_features": 18,
+  "feature_names": [
+    "mean_intensity",
+    "std_intensity",
+    "skewness",
+    "kurtosis",
+    "edge_density",
+    "edge_mean",
+    "contour_count",
+    "mean_contour_area",
+    "std_contour_area",
+    "max_contour_area",
+    "texture_contrast",
+    "texture_roughness",
+    "gradient_entropy",
+    "lbp_uniformity",
+    "lbp_variance",
+    "hist_entropy",
+    "hist_energy",
+    "hist_skew"
+  ],
+  "classes": [
+    "crazing",
+    "inclusion",
+    "patches",
+    "pitted_surface",
+    "rolled-in_scale",
+    "scratches"
+  ],
+  "confusion_matrix": [
+    [
+      60,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      47,
+      0,
+      12,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      59,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      60,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      60,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      60
+    ]
+  ],
+  "feature_importance": {
+    "lbp_variance": 0.20851658190177452,
+    "std_intensity": 0.12695428985485793,
+    "texture_contrast": 0.08721073011841389,
+    "hist_skew": 0.08606401216240628,
+    "texture_roughness": 0.07611102372596616,
+    "gradient_entropy": 0.07491592716722564,
+    "hist_entropy": 0.06557551101797267,
+    "skewness": 0.06542819807434708,
+    "kurtosis": 0.05301168350549786,
+    "mean_intensity": 0.041152007374337336,
+    "hist_energy": 0.03657841477790391,
+    "edge_density": 0.02141571641664065,
+    "contour_count": 0.019783052433854885,
+    "mean_contour_area": 0.01644175370709952,
+    "edge_mean": 0.011385250105087716,
+    "max_contour_area": 0.005767025774854337,
+    "std_contour_area": 0.003688821881759731,
+    "lbp_uniformity": 0.0
+  }
+}

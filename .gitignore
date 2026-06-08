@@ -1,7 +1,8 @@
-# Dataset files (26MB — download via kagglehub)
-data/
-# Model files (pickles)
-models/
-# Python cache
 __pycache__/
 *.pyc
+*.pyo
+.DS_Store
+.venv/
+venv/
+*.egg-info/
+.ipynb_checkpoints/

@@ -77,7 +77,7 @@ def main():
     print(f"{'='*50}")
     print("\nAll class probabilities:")
     for cls, prob in sorted(result['probabilities'].items(), key=lambda x: -x[1]):
-        bar = "█" * int(prob * 40)
+        bar = "#" * int(prob * 40)
         print(f"  {cls:<18s} {prob:.4f}  {bar}")
 
 
